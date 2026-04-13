@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
+models/*.pkl
+data/raw/
+data/processed/
+reports/figures/
+reports/*.html
+.ipynb_checkpoints/
+*.log
